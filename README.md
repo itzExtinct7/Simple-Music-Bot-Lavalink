@@ -1,8 +1,15 @@
 # Simple Music Bot — Lavalink Edition
 
+![Repository Views](https://api.visitorbadge.io/api/VisitorHit?user=itzExtinct7&repo=Simple-Music-Bot-Lavalink&label=Repository%20Views&countColor=%23C7F36B)
+
+
 A Discord slash-command music bot built with **Discord.js v14**, **Lavalink v4**, and **Shoukaku**.
 
 Created and maintained by **MR EXTINCT CODES**.
+
+## Video tutorial
+
+[Watch the setup tutorial on YouTube](https://youtu.be/oDoJB82Ry1A)
 
 ## Features
 
